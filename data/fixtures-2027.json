@@ -1,7 +1,7 @@
 {
   "year": "2027",
   "count": 139,
-  "generated_at": "2026-11-29T12:44:25+00:00",
+  "generated_at": "2026-11-30T14:40:40+00:00",
   "events": [
     {
       "uid": "13685",
@@ -1421,19 +1421,17 @@
       "uid": "13408",
       "date": "2027-08-20",
       "weekday": "Fr",
-      "region": "AG",
+      "region": "ZH/SH",
       "code": "M",
       "name": "Aargauer 3-Tage OL",
       "organizer": "OLK Rafzerfeld-Bülach",
-      "location": "Kaiserstuhl",
+      "location": "Stadel",
       "distance": "S",
-      "terrain": "stadt",
-      "lat": 47.56765,
-      "lon": 8.408724,
-      "coord_source": "omap",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13408",
-      "omap_name": "Kaiserstuhl",
-      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=934"
+      "terrain": "mix",
+      "lat": 47.53750228881836,
+      "lon": 8.468390464782715,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13408"
     },
     {
       "uid": "13409",
