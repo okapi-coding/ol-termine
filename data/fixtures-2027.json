@@ -1,7 +1,7 @@
 {
   "year": "2027",
-  "count": 139,
-  "generated_at": "2026-12-01T22:01:57+00:00",
+  "count": 143,
+  "generated_at": "2026-12-03T03:16:11+00:00",
   "events": [
     {
       "uid": "13685",
@@ -334,6 +334,22 @@
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13804",
       "omap_name": "Weinfelden",
       "omap_url": "https://omap.ch/map_detail.php?lang=&idm=143"
+    },
+    {
+      "uid": "13908",
+      "date": "2027-03-06",
+      "weekday": "Sa",
+      "region": "SR",
+      "code": "",
+      "name": "107. CO populaire",
+      "organizer": "CARE Vevey-Orientation",
+      "location": "Mont-Pèlerin / Chardonne",
+      "distance": "L",
+      "terrain": "mix",
+      "lat": 46.49686813354492,
+      "lon": 6.819281101226807,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13908"
     },
     {
       "uid": "13433",
@@ -844,6 +860,24 @@
       "lon": 9.046473503112793,
       "coord_source": "approx",
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13716"
+    },
+    {
+      "uid": "13912",
+      "date": "2027-05-06",
+      "weekday": "Do",
+      "region": "SR",
+      "code": "S",
+      "name": "45. Relais UBOL",
+      "organizer": "UBOL",
+      "location": "Les Gollières",
+      "distance": "M",
+      "terrain": "wald",
+      "lat": 47.039568,
+      "lon": 6.859682,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13912",
+      "omap_name": "Les Gollières",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1175"
     },
     {
       "uid": "13660",
@@ -1450,6 +1484,22 @@
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13409",
       "omap_name": "Ämperg",
       "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1072"
+    },
+    {
+      "uid": "13909",
+      "date": "2027-08-21",
+      "weekday": "Sa",
+      "region": "SR",
+      "code": "",
+      "name": "108. CO populaire",
+      "organizer": "CARE Vevey-Orientation",
+      "location": "Châtel-St-Denis",
+      "distance": "M",
+      "terrain": "stadt",
+      "lat": 46.519901275634766,
+      "lon": 6.948956489562988,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13909"
     },
     {
       "uid": "13410",
@@ -2191,6 +2241,22 @@
       "lon": -0.16169418306190594,
       "coord_source": "exact",
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13883"
+    },
+    {
+      "uid": "13910",
+      "date": "2027-10-30",
+      "weekday": "Sa",
+      "region": "SR",
+      "code": "",
+      "name": "109. CO populaire",
+      "organizer": "CARE Vevey-Orientation",
+      "location": "Mont-Vuarat / Attalens",
+      "distance": "L",
+      "terrain": "mix",
+      "lat": 46.50752639770508,
+      "lon": 6.870649814605713,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13910"
     },
     {
       "uid": "13709",
