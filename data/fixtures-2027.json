@@ -1,7 +1,7 @@
 {
   "year": "2027",
-  "count": 143,
-  "generated_at": "2026-12-04T04:52:21+00:00",
+  "count": 144,
+  "generated_at": "2026-12-05T12:45:04+00:00",
   "events": [
     {
       "uid": "13685",
@@ -450,10 +450,12 @@
       "location": "Steppberg",
       "distance": "L",
       "terrain": "wald",
-      "lat": 47.5406608581543,
-      "lon": 7.805811882019043,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13464"
+      "lat": 47.535091,
+      "lon": 7.823761,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13464",
+      "omap_name": "Steppberg",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1525"
     },
     {
       "uid": "13659",
@@ -872,12 +874,12 @@
       "location": "Les Gollières",
       "distance": "M",
       "terrain": "wald",
-      "lat": 47.039568,
-      "lon": 6.859682,
+      "lat": 47.048562,
+      "lon": 6.859585,
       "coord_source": "omap",
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13912",
       "omap_name": "Les Gollières",
-      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1175"
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1382"
     },
     {
       "uid": "13660",
@@ -1184,6 +1186,24 @@
       "lon": 7.555543899536133,
       "coord_source": "approx",
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13612"
+    },
+    {
+      "uid": "13913",
+      "date": "2027-06-19",
+      "weekday": "Sa",
+      "region": "ZS",
+      "code": "*",
+      "name": "57. Zuger Sommer OL",
+      "organizer": "OLV Zug",
+      "location": "Menzingen",
+      "distance": "",
+      "terrain": "stadt",
+      "lat": 47.17024,
+      "lon": 8.586196,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13913",
+      "omap_name": "Menzingen",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=679"
     },
     {
       "uid": "13571",
@@ -1596,12 +1616,12 @@
       "location": "Zunzgerhard",
       "distance": "L",
       "terrain": "wald",
-      "lat": 47.445317,
-      "lon": 7.770079,
+      "lat": 47.454311,
+      "lon": 7.770135,
       "coord_source": "omap",
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13570",
       "omap_name": "Zunzgerhard",
-      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=834"
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1524"
     },
     {
       "uid": "13656",
@@ -1636,24 +1656,6 @@
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13722"
     },
     {
-      "uid": "13399",
-      "date": "2027-08-29",
-      "weekday": "So",
-      "region": "NOS",
-      "code": "b",
-      "name": "Nationale OL-Fünferstaffel",
-      "organizer": "OL Regio Wil",
-      "location": "Selamatt",
-      "distance": "L",
-      "terrain": "wald",
-      "lat": 47.170136,
-      "lon": 9.28539,
-      "coord_source": "omap",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13399",
-      "omap_name": "Selamatt (Alt St. Johann)",
-      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=976"
-    },
-    {
       "uid": "13723",
       "date": "2027-08-29",
       "weekday": "So",
@@ -1668,6 +1670,24 @@
       "lon": null,
       "coord_source": null,
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13723"
+    },
+    {
+      "uid": "13399",
+      "date": "2027-08-29",
+      "weekday": "So",
+      "region": "NOS",
+      "code": "b",
+      "name": "69. Nationale 5er Staffel",
+      "organizer": "OL Regio Wil",
+      "location": "Selamatt",
+      "distance": "L",
+      "terrain": "wald",
+      "lat": 47.170136,
+      "lon": 9.28539,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13399",
+      "omap_name": "Selamatt (Alt St. Johann)",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=976"
     },
     {
       "uid": "13560",
@@ -2185,12 +2205,12 @@
       "location": "Zunzgerhard",
       "distance": "",
       "terrain": "wald",
-      "lat": 47.445317,
-      "lon": 7.770079,
+      "lat": 47.454311,
+      "lon": 7.770135,
       "coord_source": "omap",
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13474",
       "omap_name": "Zunzgerhard",
-      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=834"
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1524"
     },
     {
       "uid": "13576",

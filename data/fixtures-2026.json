@@ -1,7 +1,7 @@
 {
   "year": "2026",
   "count": 197,
-  "generated_at": "2026-12-04T04:52:21+00:00",
+  "generated_at": "2026-12-05T12:45:04+00:00",
   "events": [
     {
       "uid": "13356",
@@ -2116,10 +2116,12 @@
       "location": "Bohärdli",
       "distance": "",
       "terrain": "wald",
-      "lat": 47.22751235961914,
-      "lon": 7.802735328674316,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13282"
+      "lat": 47.229313,
+      "lon": 7.814959,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13282",
+      "omap_name": "Bohärdli",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1609"
     },
     {
       "uid": "13358",
@@ -2173,7 +2175,7 @@
       "coord_source": "omap",
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13472",
       "omap_name": "Oberwald-Guggli",
-      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=37"
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1501"
     },
     {
       "uid": "12980",
@@ -2944,12 +2946,12 @@
       "location": "Zunzgerhard",
       "distance": "",
       "terrain": "wald",
-      "lat": 47.445317,
-      "lon": 7.770079,
+      "lat": 47.454311,
+      "lon": 7.770135,
       "coord_source": "omap",
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13196",
       "omap_name": "Zunzgerhard",
-      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=834"
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1524"
     },
     {
       "uid": "13457",

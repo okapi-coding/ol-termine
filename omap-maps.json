@@ -1,7 +1,7 @@
 {
  "source": "https://omap.ch/list.php?lang=",
- "generated_at": "2026-11-27T22:07:35+00:00",
- "count": 3627,
+ "generated_at": "2026-12-05T12:45:04+00:00",
+ "count": 3638,
  "maps": [
   {
    "id": "s100416",
@@ -184,24 +184,14 @@
    "lon": 7.558877
   },
   {
-   "id": "727",
-   "name": "Adlisberg",
-   "category": "fuss",
-   "club": "OLG Zürich",
-   "scale": "1:15'000",
-   "year": "2020",
-   "lat": 47.377091,
-   "lon": 8.59065
-  },
-  {
-   "id": "727_48",
+   "id": "1254",
    "name": "Adlisberg",
    "category": "fuss",
    "club": "OLG Zürich",
    "scale": "1:10'000",
-   "year": "2020",
-   "lat": 47.377091,
-   "lon": 8.59065
+   "year": "2026",
+   "lat": 47.369857,
+   "lon": 8.594466
   },
   {
    "id": "1020274",
@@ -817,7 +807,7 @@
    "id": "1467",
    "name": "Altstätten SG",
    "category": "sprint",
-   "club": "OLG St. Gallen-Appenzell",
+   "club": "OLG St. Gallen/Appenzell",
    "scale": "1:4'000",
    "year": "2026",
    "lat": 47.378982,
@@ -917,7 +907,7 @@
    "id": "1262",
    "name": "Appenzell",
    "category": "sprint",
-   "club": "OLG St. Gallen-Appenzell",
+   "club": "OLG St. Gallen/Appenzell",
    "scale": "1:4'000",
    "year": "2023",
    "lat": 47.330021,
@@ -3522,6 +3512,16 @@
    "year": "2015",
    "lat": 47.209651,
    "lon": 8.164621
+  },
+  {
+   "id": "1609",
+   "name": "Bohärdli",
+   "category": "fuss",
+   "club": "OL Oberaargau",
+   "scale": "1:10'000",
+   "year": "2026",
+   "lat": 47.229313,
+   "lon": 7.814959
   },
   {
    "id": "460",
@@ -7704,6 +7704,16 @@
    "lon": 8.61592
   },
   {
+   "id": "1381",
+   "name": "Dame Othenette",
+   "category": "fuss",
+   "club": "ANCO",
+   "scale": "1:7'500",
+   "year": "2026",
+   "lat": 46.987797,
+   "lon": 6.850383
+  },
+  {
    "id": "1020180",
    "name": "Davos-Platz",
    "category": "sprint",
@@ -8057,7 +8067,7 @@
    "id": "994",
    "name": "Dorf Herisau",
    "category": "sprint",
-   "club": "OLG St. Gallen-Appenzell",
+   "club": "OLG St. Gallen/Appenzell",
    "scale": "1:4'000",
    "year": "2022",
    "lat": 47.386156,
@@ -8927,7 +8937,7 @@
    "id": "1169",
    "name": "Eggen",
    "category": "fuss",
-   "club": "OLG St. Gallen-Appenzell",
+   "club": "OLG St. Gallen/Appenzell",
    "scale": "1:10'000",
    "year": "2022",
    "lat": 47.402178,
@@ -9962,6 +9972,16 @@
    "year": "2011",
    "lat": 46.921155,
    "lon": 7.322417
+  },
+  {
+   "id": "1419",
+   "name": "Forst",
+   "category": "fuss",
+   "club": "OLG Bern",
+   "scale": "1:15'000",
+   "year": "2026",
+   "lat": 47.004991,
+   "lon": 7.320288
   },
   {
    "id": "s101456",
@@ -11267,7 +11287,7 @@
    "id": "1500",
    "name": "Gossau SG",
    "category": "sprint",
-   "club": "OLG St. Gallen-Appenzell",
+   "club": "OLG St. Gallen/Appenzell",
    "scale": "1:4'000",
    "year": "2026",
    "lat": 47.412651,
@@ -12737,7 +12757,7 @@
    "id": "1256",
    "name": "Hirschberg",
    "category": "fuss",
-   "club": "OLG St. Gallen-Appenzell",
+   "club": "OLG St. Gallen/Appenzell",
    "scale": "1:10'000",
    "year": "2023",
    "lat": 47.346854,
@@ -13382,6 +13402,16 @@
    "year": "2010",
    "lat": 46.924992,
    "lon": 7.523961
+  },
+  {
+   "id": "1617",
+   "name": "Hüenliwald",
+   "category": "fuss",
+   "club": "OLG Bern",
+   "scale": "1:10'000",
+   "year": "2026",
+   "lat": 46.924065,
+   "lon": 7.525288
   },
   {
    "id": "383",
@@ -15094,12 +15124,12 @@
    "lon": 6.830669
   },
   {
-   "id": "459",
+   "id": "1439",
    "name": "La Châtagne",
    "category": "fuss",
    "club": "ANCO",
    "scale": "1:10'000",
-   "year": "2005",
+   "year": "2026",
    "lat": 46.975348,
    "lon": 6.650095
   },
@@ -16084,6 +16114,16 @@
    "lon": 6.793895
   },
   {
+   "id": "1432",
+   "name": "Le Creux",
+   "category": "fuss",
+   "club": "ANCO",
+   "scale": "1:10'000",
+   "year": "2026",
+   "lat": 47.029666,
+   "lon": 6.701919
+  },
+  {
    "id": "s100870",
    "name": "Le Guintzet",
    "category": "school",
@@ -16112,16 +16152,6 @@
    "year": "2024",
    "lat": 46.262162,
    "lon": 7.023612
-  },
-  {
-   "id": "1279",
-   "name": "Le Prévoux",
-   "category": "fuss",
-   "club": "ANCO",
-   "scale": "1:7'500",
-   "year": "2023",
-   "lat": 47.034163,
-   "lon": 6.701857
   },
   {
    "id": "s100349",
@@ -16454,14 +16484,14 @@
    "lon": 6.762299
   },
   {
-   "id": "1175",
+   "id": "1382",
    "name": "Les Gollières",
    "category": "fuss",
    "club": "ANCO",
    "scale": "1:10'000",
-   "year": "2022",
-   "lat": 47.039568,
-   "lon": 6.859682
+   "year": "2026",
+   "lat": 47.048562,
+   "lon": 6.859585
   },
   {
    "id": "1264",
@@ -17534,16 +17564,6 @@
    "lon": 8.433615
   },
   {
-   "id": "374",
-   "name": "Längasse-Zähringer",
-   "category": "sprint",
-   "club": "OLG Bern",
-   "scale": "1:5'000",
-   "year": "2016",
-   "lat": 46.951082,
-   "lon": 7.425496
-  },
-  {
    "id": "1020074",
    "name": "Längenbüel",
    "category": "fuss",
@@ -17574,6 +17594,16 @@
    "lon": 7.676746
   },
   {
+   "id": "1521",
+   "name": "Länggasse - Zähringer",
+   "category": "sprint",
+   "club": "OLG Bern",
+   "scale": "1:4'000",
+   "year": "2026",
+   "lat": 46.95468,
+   "lon": 7.429436
+  },
+  {
    "id": "295",
    "name": "Längholz Biel",
    "category": "fuss",
@@ -17592,6 +17622,16 @@
    "year": "2013",
    "lat": 47.256511,
    "lon": 7.742487
+  },
+  {
+   "id": "1548",
+   "name": "Längwald-Chällerrain",
+   "category": "fuss",
+   "club": "OL Oberaargau",
+   "scale": "1:10'000",
+   "year": "2026",
+   "lat": 47.238588,
+   "lon": 7.715972
   },
   {
    "id": "1020126",
@@ -17822,6 +17862,16 @@
    "year": "2022",
    "lat": 47.327204,
    "lon": 8.876015
+  },
+  {
+   "id": "1559",
+   "name": "Malewagwald",
+   "category": "fuss",
+   "club": "ol.biel.seeland",
+   "scale": "1:10'000",
+   "year": "2026",
+   "lat": 47.157807,
+   "lon": 7.247419
   },
   {
    "id": "828",
@@ -19757,7 +19807,7 @@
    "id": "1296",
    "name": "Neuchlen",
    "category": "fuss",
-   "club": "OLG St. Gallen-Appenzell",
+   "club": "OLG St. Gallen/Appenzell",
    "scale": "1:10'000",
    "year": "2026",
    "lat": 47.426941,
@@ -20524,12 +20574,12 @@
    "lon": 7.567213
   },
   {
-   "id": "37",
+   "id": "1501",
    "name": "Oberwald-Guggli",
    "category": "fuss",
    "club": "OL Oberaargau",
    "scale": "1:10'000",
-   "year": "2012",
+   "year": "2026",
    "lat": 47.067471,
    "lon": 7.794077
   },
@@ -20592,6 +20642,16 @@
    "year": "2020",
    "lat": 47.14402,
    "lon": 8.506525
+  },
+  {
+   "id": "1633",
+   "name": "Oberwinterthur",
+   "category": "sprint",
+   "club": "OLC Winterthur",
+   "scale": "1:4'000",
+   "year": "2026",
+   "lat": 47.507112,
+   "lon": 8.755425
   },
   {
    "id": "s100859",
@@ -21384,12 +21444,12 @@
    "lon": 6.577605
   },
   {
-   "id": "617",
+   "id": "1303",
    "name": "Plan du Bois",
    "category": "fuss",
    "club": "ANCO",
    "scale": "1:10'000",
-   "year": "2018",
+   "year": "2026",
    "lat": 46.976468,
    "lon": 6.834079
   },
@@ -22574,6 +22634,16 @@
    "lon": 7.592992
   },
   {
+   "id": "1612",
+   "name": "Reinach Ost",
+   "category": "sprint",
+   "club": "OLG Rymenzburg",
+   "scale": "1:4'000",
+   "year": "2026",
+   "lat": 47.254441,
+   "lon": 8.186606
+  },
+  {
    "id": "s101971",
    "name": "Reinach Reinacherhof International School",
    "category": "school",
@@ -23417,7 +23487,7 @@
    "id": "529",
    "name": "Rorschacherberg",
    "category": "fuss",
-   "club": "OLG St. Gallen-Appenzell",
+   "club": "OLG St. Gallen/Appenzell",
    "scale": "1:10'000",
    "year": "2018",
    "lat": 47.454276,
@@ -23922,6 +23992,16 @@
    "year": "1999",
    "lat": 47.51946,
    "lon": 7.634059
+  },
+  {
+   "id": "1528",
+   "name": "Rütihard",
+   "category": "fuss",
+   "club": "ROLV Nordwestschweiz",
+   "scale": "1:10'000",
+   "year": "2026",
+   "lat": 47.517572,
+   "lon": 7.637766
   },
   {
    "id": "61",
@@ -29687,7 +29767,7 @@
    "id": "1444",
    "name": "Schwamm",
    "category": "fuss",
-   "club": "OLG St. Gallen-Appenzell",
+   "club": "OLG St. Gallen/Appenzell",
    "scale": "1:15'000",
    "year": "2026",
    "lat": 47.326562,
@@ -29887,7 +29967,7 @@
    "id": "511",
    "name": "Schwägalp",
    "category": "fuss",
-   "club": "OLG St. Gallen-Appenzell",
+   "club": "OLG St. Gallen/Appenzell",
    "scale": "1:10'000",
    "year": "2023",
    "lat": 47.264019,
@@ -30857,7 +30937,7 @@
    "id": "146",
    "name": "Sitterwald Süd",
    "category": "fuss",
-   "club": "OLG St. Gallen-Appenzell",
+   "club": "OLG St. Gallen/Appenzell",
    "scale": "1:10'000",
    "year": "2013",
    "lat": 47.438811,
@@ -30867,7 +30947,7 @@
    "id": "631",
    "name": "Sitterwald-Nord",
    "category": "fuss",
-   "club": "OLG St. Gallen-Appenzell",
+   "club": "OLG St. Gallen/Appenzell",
    "scale": "1:10'000",
    "year": "2019",
    "lat": 47.447581,
@@ -31194,6 +31274,16 @@
    "lon": 8.527758
   },
   {
+   "id": "1445",
+   "name": "Spitzmeilen",
+   "category": "fuss",
+   "club": "OLG St. Gallen/Appenzell",
+   "scale": "1:10'000",
+   "year": "2026",
+   "lat": 47.038275,
+   "lon": 9.235812
+  },
+  {
    "id": "s101172",
    "name": "Splachheilsule",
    "category": "school",
@@ -31387,7 +31477,7 @@
    "id": "632",
    "name": "St. Gallen",
    "category": "sprint",
-   "club": "OLG St. Gallen-Appenzell",
+   "club": "OLG St. Gallen/Appenzell",
    "scale": "1:4'000",
    "year": "2020",
    "lat": 47.420607,
@@ -31684,14 +31774,14 @@
    "lon": 9.421945
   },
   {
-   "id": "451",
-   "name": "Stadlerberg-Sanzenberg",
+   "id": "1563",
+   "name": "Stadlerberg-Sanzenberg Aktualisierung",
    "category": "fuss",
    "club": "OLC Kapreolo",
-   "scale": "1:15'000",
-   "year": "2019",
-   "lat": 47.540446,
-   "lon": 8.434794
+   "scale": "1:10'000",
+   "year": "2026",
+   "lat": 47.540331,
+   "lon": 8.448074
   },
   {
    "id": "1099",
@@ -32194,6 +32284,16 @@
    "lon": 7.800602
   },
   {
+   "id": "1525",
+   "name": "Steppberg",
+   "category": "fuss",
+   "club": "ROLV Nordwestschweiz",
+   "scale": "1:10'000",
+   "year": "2026",
+   "lat": 47.535091,
+   "lon": 7.823761
+  },
+  {
    "id": "134",
    "name": "Stetten",
    "category": "fuss",
@@ -32637,7 +32737,7 @@
    "id": "145",
    "name": "Tannenberg",
    "category": "fuss",
-   "club": "OLG St. Gallen-Appenzell",
+   "club": "OLG St. Gallen/Appenzell",
    "scale": "1:10'000",
    "year": "2020",
    "lat": 47.457448,
@@ -34444,22 +34544,12 @@
    "lon": 5.937676
   },
   {
-   "id": "38_1",
-   "name": "Wagenrain Nord",
-   "category": "fuss",
-   "club": "Bussola ok",
-   "scale": "1:10'000",
-   "year": "2018",
-   "lat": 47.379823,
-   "lon": 8.272878
-  },
-  {
-   "id": "38",
+   "id": "1376",
    "name": "Wagenrain Süd",
    "category": "fuss",
    "club": "Bussola ok",
    "scale": "1:10'000",
-   "year": "2013",
+   "year": "2026",
    "lat": 47.361641,
    "lon": 8.29907
   },
@@ -35434,6 +35524,16 @@
    "lon": 7.840204
   },
   {
+   "id": "1588",
+   "name": "Wohlen",
+   "category": "sprint",
+   "club": "Bussola ok",
+   "scale": "1:4'000",
+   "year": "2026",
+   "lat": 47.343848,
+   "lon": 8.272316
+  },
+  {
    "id": "410_24",
    "name": "Wohlengraben",
    "category": "fuss",
@@ -36052,6 +36152,16 @@
    "year": "2006",
    "lat": 47.448571,
    "lon": 7.78702
+  },
+  {
+   "id": "1524",
+   "name": "Zunzgerhard",
+   "category": "fuss",
+   "club": "ROLV Nordwestschweiz",
+   "scale": "1:10'000",
+   "year": "2026",
+   "lat": 47.454311,
+   "lon": 7.770135
   },
   {
    "id": "834",
