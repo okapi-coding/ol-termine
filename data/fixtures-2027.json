@@ -1,7 +1,7 @@
 {
   "year": "2027",
-  "count": 144,
-  "generated_at": "2026-12-08T15:00:01+00:00",
+  "count": 146,
+  "generated_at": "2026-12-09T17:28:26+00:00",
   "events": [
     {
       "uid": "13685",
@@ -134,6 +134,38 @@
       "lon": 8.546067721816858,
       "coord_source": "exact",
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13690"
+    },
+    {
+      "uid": "13916",
+      "date": "2027-02-06",
+      "weekday": "Sa",
+      "region": "GL/GR",
+      "code": "**A",
+      "name": "3. S-chanfer Ski-OL Sprint, SM Kurz, Cup",
+      "organizer": "Ski-O Swiss",
+      "location": "S-chanf - Flin",
+      "distance": "M",
+      "terrain": "wald",
+      "lat": 46.62601089477539,
+      "lon": 10.016264915466309,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13916"
+    },
+    {
+      "uid": "13918",
+      "date": "2027-02-07",
+      "weekday": "So",
+      "region": "GL/GR",
+      "code": "**A",
+      "name": "9. Engadiner Ski-OL, SM Lang, Cup 6",
+      "organizer": "Ski-O Swiss",
+      "location": "S-chanf - Flin",
+      "distance": "L",
+      "terrain": "wald",
+      "lat": 46.62601089477539,
+      "lon": 10.016264915466309,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13918"
     },
     {
       "uid": "13861",
@@ -1048,9 +1080,9 @@
       "location": "Stadt Zürich",
       "distance": "S",
       "terrain": "stadt",
-      "lat": 47.36813735961914,
-      "lon": 8.540693283081055,
-      "coord_source": "approx",
+      "lat": 47.377635145218804,
+      "lon": 8.53437952583571,
+      "coord_source": "exact",
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13386"
     },
     {
