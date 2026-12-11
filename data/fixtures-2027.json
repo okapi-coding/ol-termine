@@ -1,7 +1,7 @@
 {
   "year": "2027",
-  "count": 146,
-  "generated_at": "2026-12-10T19:00:19+00:00",
+  "count": 152,
+  "generated_at": "2026-12-11T20:15:34+00:00",
   "events": [
     {
       "uid": "13685",
@@ -630,6 +630,22 @@
       "omap_url": "https://omap.ch/map_detail.php?lang=&idm=269"
     },
     {
+      "uid": "13923",
+      "date": "2027-04-03",
+      "weekday": "Sa",
+      "region": "AUSL.",
+      "code": "SC301",
+      "name": "Weekend Côte d Or MTBO Dijon Massenstart",
+      "organizer": "VALLEE DE L OUCHE",
+      "location": "Chenôve (F)",
+      "distance": "L",
+      "terrain": "wald",
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13923"
+    },
+    {
       "uid": "13439",
       "date": "2027-04-04",
       "weekday": "So",
@@ -644,6 +660,38 @@
       "lon": 7.407665886695138,
       "coord_source": "exact",
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13439"
+    },
+    {
+      "uid": "13924",
+      "date": "2027-04-04",
+      "weekday": "So",
+      "region": "AUSL.",
+      "code": "SC302",
+      "name": "Weekend Côte d Or MTBO Dijon Mittel",
+      "organizer": "VALLEE DE L OUCHE",
+      "location": "Chenôve (F)",
+      "distance": "M",
+      "terrain": "wald",
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13924"
+    },
+    {
+      "uid": "13925",
+      "date": "2027-04-10",
+      "weekday": "Sa",
+      "region": "AUSL.",
+      "code": "SC303",
+      "name": "Ticino River MTBO Meeting",
+      "organizer": "A.S.D. NIRVANA VERDE",
+      "location": "Como (I)",
+      "distance": "",
+      "terrain": "unbekannt",
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13925"
     },
     {
       "uid": "13441",
@@ -672,8 +720,8 @@
       "location": "Seuzach",
       "distance": "S",
       "terrain": "stadt",
-      "lat": 47.5399355063326,
-      "lon": 8.728777319158711,
+      "lat": 47.54001762215971,
+      "lon": 8.728673043678079,
       "coord_source": "exact",
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13625"
     },
@@ -712,6 +760,22 @@
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13714",
       "omap_name": "Novaggio",
       "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1195"
+    },
+    {
+      "uid": "13926",
+      "date": "2027-04-11",
+      "weekday": "So",
+      "region": "AUSL.",
+      "code": "SC304",
+      "name": "Ticino River MTBO Meeting",
+      "organizer": "A.S.D. NIRVANA VERDE",
+      "location": "Como (I)",
+      "distance": "",
+      "terrain": "unbekannt",
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13926"
     },
     {
       "uid": "13671",
@@ -1084,6 +1148,38 @@
       "lon": 8.53437952583571,
       "coord_source": "exact",
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13386"
+    },
+    {
+      "uid": "13929",
+      "date": "2027-05-29",
+      "weekday": "Sa",
+      "region": "SR",
+      "code": "SC305",
+      "name": "Weekend Vionnaz Langdistanz",
+      "organizer": "Nicolas Pinsard, Bike Kommissi Vionnaz",
+      "location": "L 🌲",
+      "distance": "",
+      "terrain": "unbekannt",
+      "lat": 46.621063232421875,
+      "lon": 6.406249046325684,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13929"
+    },
+    {
+      "uid": "13930",
+      "date": "2027-05-30",
+      "weekday": "So",
+      "region": "SR",
+      "code": "SC306",
+      "name": "Weekend Vionnaz Doppelsprint",
+      "organizer": "Nicolas Pinsard, Bike Kommissi Vionnaz",
+      "location": "S 🌲",
+      "distance": "",
+      "terrain": "unbekannt",
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13930"
     },
     {
       "uid": "13699",
@@ -1878,7 +1974,7 @@
       "date": "2027-09-05",
       "weekday": "So",
       "region": "NWS",
-      "code": "SC",
+      "code": "SC307",
       "name": "13.  Nordwestschweizer Bike-OL (SM Langd",
       "organizer": "Bike-O Nordwestschweiz",
       "location": "Röseren",
