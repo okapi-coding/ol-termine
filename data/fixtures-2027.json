@@ -1,7 +1,7 @@
 {
   "year": "2027",
-  "count": 152,
-  "generated_at": "2026-12-12T19:03:49+00:00",
+  "count": 162,
+  "generated_at": "2026-12-13T18:35:32+00:00",
   "events": [
     {
       "uid": "13685",
@@ -778,6 +778,22 @@
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13926"
     },
     {
+      "uid": "13931",
+      "date": "2027-04-16",
+      "weekday": "Fr",
+      "region": "NOS",
+      "code": "",
+      "name": "1. Lauf Öpfel-Trophy",
+      "organizer": "thurgorienta",
+      "location": "Matzingen",
+      "distance": "S",
+      "terrain": "stadt",
+      "lat": 47.529720306396484,
+      "lon": 8.93531322479248,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13931"
+    },
+    {
       "uid": "13671",
       "date": "2027-04-17",
       "weekday": "Sa",
@@ -844,6 +860,22 @@
       "lon": 8.69852352142334,
       "coord_source": "approx",
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13741"
+    },
+    {
+      "uid": "13932",
+      "date": "2027-04-23",
+      "weekday": "Fr",
+      "region": "NOS",
+      "code": "",
+      "name": "2. Lauf Öpfel-Trophy",
+      "organizer": "OL Amriswil",
+      "location": "Sulgen",
+      "distance": "S",
+      "terrain": "mix",
+      "lat": 47.54407501220703,
+      "lon": 9.187394142150879,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13932"
     },
     {
       "uid": "13572",
@@ -926,6 +958,22 @@
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13739",
       "omap_name": "Lausen",
       "omap_url": "https://omap.ch/map_detail.php?lang=&idm=473"
+    },
+    {
+      "uid": "13933",
+      "date": "2027-04-30",
+      "weekday": "Fr",
+      "region": "NOS",
+      "code": "",
+      "name": "3. Lauf Öpfel-Trophy",
+      "organizer": "OL Regio Wil",
+      "location": "Rickenbach",
+      "distance": "S",
+      "terrain": "stadt",
+      "lat": 47.5504264831543,
+      "lon": 8.797550201416016,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13933"
     },
     {
       "uid": "13745",
@@ -1116,6 +1164,22 @@
       "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1144"
     },
     {
+      "uid": "13934",
+      "date": "2027-05-21",
+      "weekday": "Fr",
+      "region": "NOS",
+      "code": "*",
+      "name": "4. Lauf Öpfel-Trophy",
+      "organizer": "thurgorienta",
+      "location": "Gachnang",
+      "distance": "S",
+      "terrain": "stadt",
+      "lat": 47.54985427856445,
+      "lon": 8.852757453918457,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13934"
+    },
+    {
       "uid": "13385",
       "date": "2027-05-22",
       "weekday": "Sa",
@@ -1148,6 +1212,22 @@
       "lon": 8.53437952583571,
       "coord_source": "exact",
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13386"
+    },
+    {
+      "uid": "13935",
+      "date": "2027-05-28",
+      "weekday": "Fr",
+      "region": "NOS",
+      "code": "",
+      "name": "5. Lauf Öpfel-Trophy",
+      "organizer": "thurgorienta",
+      "location": "Diessenhofen",
+      "distance": "S",
+      "terrain": "stadt",
+      "lat": 47.67935562133789,
+      "lon": 8.726051330566406,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13935"
     },
     {
       "uid": "13929",
@@ -1196,6 +1276,22 @@
       "lon": 8.028675079345703,
       "coord_source": "approx",
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13699"
+    },
+    {
+      "uid": "13936",
+      "date": "2027-06-04",
+      "weekday": "Fr",
+      "region": "NOS",
+      "code": "",
+      "name": "6. Lauf Öpfel-Trophy",
+      "organizer": "OL Regio Wil",
+      "location": "Balterswil",
+      "distance": "S",
+      "terrain": "stadt",
+      "lat": 47.45332336425781,
+      "lon": 8.937114715576172,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13936"
     },
     {
       "uid": "13509",
@@ -1266,6 +1362,24 @@
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13721",
       "omap_name": "Lugano-Cassarate",
       "omap_url": "https://omap.ch/map_detail.php?lang=&idm=885"
+    },
+    {
+      "uid": "13937",
+      "date": "2027-06-11",
+      "weekday": "Fr",
+      "region": "NOS",
+      "code": "",
+      "name": "7. Lauf Öpfel-Trophy",
+      "organizer": "OL Regio Wil",
+      "location": "Ettenhausen",
+      "distance": "S",
+      "terrain": "stadt",
+      "lat": 47.481563,
+      "lon": 8.898101,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13937",
+      "omap_name": "Ettenhausen",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=749"
     },
     {
       "uid": "13652",
@@ -1616,6 +1730,22 @@
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13408"
     },
     {
+      "uid": "13938",
+      "date": "2027-08-20",
+      "weekday": "Fr",
+      "region": "NOS",
+      "code": "",
+      "name": "8. Lauf Öpfel-Trophy",
+      "organizer": "OL Amriswil",
+      "location": "Güttingen",
+      "distance": "S",
+      "terrain": "stadt",
+      "lat": 47.5975227355957,
+      "lon": 9.28917121887207,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13938"
+    },
+    {
       "uid": "13409",
       "date": "2027-08-21",
       "weekday": "Sa",
@@ -1732,6 +1862,22 @@
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13616",
       "omap_name": "Sängeli",
       "omap_url": "https://omap.ch/map_detail.php?lang=&idm=665"
+    },
+    {
+      "uid": "13940",
+      "date": "2027-08-27",
+      "weekday": "Fr",
+      "region": "NOS",
+      "code": "",
+      "name": "9. Lauf Öpfel-Trophy",
+      "organizer": "thurgorienta",
+      "location": "Müllheim",
+      "distance": "S",
+      "terrain": "stadt",
+      "lat": 47.60130310058594,
+      "lon": 8.999277114868164,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13940"
     },
     {
       "uid": "13570",
@@ -1888,6 +2034,22 @@
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13884",
       "omap_name": "Bremgarten",
       "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1020297"
+    },
+    {
+      "uid": "13939",
+      "date": "2027-09-03",
+      "weekday": "Fr",
+      "region": "NOS",
+      "code": "",
+      "name": "10. Lauf Öpfel-Trophy",
+      "organizer": "OL Amriswil",
+      "location": "Bussnang",
+      "distance": "S",
+      "terrain": "stadt",
+      "lat": 47.537696838378906,
+      "lon": 9.108999252319336,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13939"
     },
     {
       "uid": "13559",
