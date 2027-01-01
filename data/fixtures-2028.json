@@ -1,7 +1,7 @@
 {
   "year": "2028",
-  "count": 56,
-  "generated_at": "2026-11-27T13:15:38+00:00",
+  "count": 64,
+  "generated_at": "2027-01-01T11:56:05+00:00",
   "events": [
     {
       "uid": "13813",
@@ -27,13 +27,15 @@
       "code": "S",
       "name": "Metsässe #11",
       "organizer": "Niggli Events / ol norska",
-      "location": "Hürnberg",
+      "location": "Worbberg",
       "distance": "",
       "terrain": "wald",
-      "lat": 46.889808654785156,
-      "lon": 7.599303245544434,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13833"
+      "lat": 46.933002,
+      "lon": 7.583082,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13833",
+      "omap_name": "Worbberg",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=151"
     },
     {
       "uid": "13782",
@@ -62,10 +64,12 @@
       "location": "Allschwilerwald-Süd",
       "distance": "L",
       "terrain": "wald",
-      "lat": 47.54563903808594,
-      "lon": 7.536828994750977,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13783"
+      "lat": 47.517705,
+      "lon": 7.531556,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13783",
+      "omap_name": "Allschwilerwald",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=348"
     },
     {
       "uid": "13877",
@@ -78,10 +82,12 @@
       "location": "Rheinfelderberg",
       "distance": "L",
       "terrain": "wald",
-      "lat": 47.5599479675293,
-      "lon": 7.81551456451416,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13877"
+      "lat": 47.535256,
+      "lon": 7.770639,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13877",
+      "omap_name": "Rheinfelderberg",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1526"
     },
     {
       "uid": "13814",
@@ -116,6 +122,24 @@
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13835"
     },
     {
+      "uid": "13889",
+      "date": "2028-03-10",
+      "weekday": "Fr",
+      "region": "BE/SO",
+      "code": "b",
+      "name": "Berner Nacht OL",
+      "organizer": "OLG Bern",
+      "location": "Forst",
+      "distance": "",
+      "terrain": "wald",
+      "lat": 47.004991,
+      "lon": 7.320288,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13889",
+      "omap_name": "Forst",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1419"
+    },
+    {
       "uid": "13836",
       "date": "2028-03-12",
       "weekday": "So",
@@ -132,6 +156,24 @@
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13836"
     },
     {
+      "uid": "13888",
+      "date": "2028-03-17",
+      "weekday": "Fr",
+      "region": "BE/SO",
+      "code": "b",
+      "name": "norska Nacht OL",
+      "organizer": "ol norska",
+      "location": "Locheberg",
+      "distance": "",
+      "terrain": "wald",
+      "lat": 46.87,
+      "lon": 7.609146,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13888",
+      "omap_name": "Locheberg",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=658"
+    },
+    {
       "uid": "13759",
       "date": "2028-03-19",
       "weekday": "So",
@@ -142,10 +184,12 @@
       "location": "Sissacherflue-Limperg-Halmet L 🌲",
       "distance": "",
       "terrain": "unbekannt",
-      "lat": null,
-      "lon": null,
-      "coord_source": null,
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13759"
+      "lat": 47.481129,
+      "lon": 7.823371,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13759",
+      "omap_name": "Sissacherflue",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1020321"
     },
     {
       "uid": "13760",
@@ -158,10 +202,12 @@
       "location": "Monte San Giorgio",
       "distance": "M",
       "terrain": "wald",
-      "lat": 45.888946533203125,
-      "lon": 8.948883056640625,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13760"
+      "lat": 45.89767,
+      "lon": 8.933209,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13760",
+      "omap_name": "Monte San Giorgio",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1322"
     },
     {
       "uid": "13761",
@@ -174,10 +220,12 @@
       "location": "Mendrisio",
       "distance": "S",
       "terrain": "stadt",
-      "lat": 45.8812370300293,
-      "lon": 8.971078872680664,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13761"
+      "lat": 45.868614,
+      "lon": 8.986057,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13761",
+      "omap_name": "Mendrisio",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1235"
     },
     {
       "uid": "13767",
@@ -206,10 +254,12 @@
       "location": "Forst",
       "distance": "",
       "terrain": "wald",
-      "lat": 46.76137924194336,
-      "lon": 7.542206287384033,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13837"
+      "lat": 47.004991,
+      "lon": 7.320288,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13837",
+      "omap_name": "Forst",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1419"
     },
     {
       "uid": "13762",
@@ -222,10 +272,12 @@
       "location": "Rappenchopf",
       "distance": "L",
       "terrain": "wald",
-      "lat": 47.066368103027344,
-      "lon": 7.4149861335754395,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13762"
+      "lat": 47.184319,
+      "lon": 7.821239,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13762",
+      "omap_name": "Rappenchopf",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=518"
     },
     {
       "uid": "13763",
@@ -238,10 +290,12 @@
       "location": "Langenthal",
       "distance": "S",
       "terrain": "stadt",
-      "lat": 47.212921142578125,
-      "lon": 7.807295799255371,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13763"
+      "lat": 47.211427,
+      "lon": 7.781832,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13763",
+      "omap_name": "Langenthal",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1036"
     },
     {
       "uid": "13846",
@@ -286,10 +340,12 @@
       "location": "Augusta Raurica",
       "distance": "S",
       "terrain": "stadt",
-      "lat": 47.53196716308594,
-      "lon": 7.719374656677246,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13779"
+      "lat": 47.531744,
+      "lon": 7.721322,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13779",
+      "omap_name": "Augusta Raurica",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=s102158"
     },
     {
       "uid": "13838",
@@ -302,10 +358,12 @@
       "location": "Hürnberg",
       "distance": "",
       "terrain": "wald",
-      "lat": 46.889808654785156,
-      "lon": 7.599303245544434,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13838"
+      "lat": 46.896986,
+      "lon": 7.609231,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13838",
+      "omap_name": "Hürnberg",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1589"
     },
     {
       "uid": "13780",
@@ -318,10 +376,12 @@
       "location": "Basel City",
       "distance": "S",
       "terrain": "stadt",
-      "lat": 47.547813415527344,
-      "lon": 7.6145734786987305,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13780"
+      "lat": 47.553625,
+      "lon": 7.584759,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13780",
+      "omap_name": "Basel City",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1081"
     },
     {
       "uid": "13781",
@@ -334,10 +394,12 @@
       "location": "Dreispitz",
       "distance": "S",
       "terrain": "stadt",
-      "lat": null,
-      "lon": null,
-      "coord_source": null,
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13781"
+      "lat": 47.533363,
+      "lon": 7.604624,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13781",
+      "omap_name": "Dreispitz",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1531"
     },
     {
       "uid": "13839",
@@ -350,10 +412,12 @@
       "location": "Biel Mett",
       "distance": "S",
       "terrain": "stadt",
-      "lat": 47.14767074584961,
-      "lon": 7.276289463043213,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13839"
+      "lat": 47.148862,
+      "lon": 7.280412,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13839",
+      "omap_name": "Biel-Mett",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=347"
     },
     {
       "uid": "13764",
@@ -366,10 +430,12 @@
       "location": "Aarau Altstadt",
       "distance": "S",
       "terrain": "stadt",
-      "lat": 47.3929328918457,
-      "lon": 8.043623924255371,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13764"
+      "lat": 47.399146,
+      "lon": 8.061225,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13764",
+      "omap_name": "Aarau-Altstadt",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=388"
     },
     {
       "uid": "13765",
@@ -382,10 +448,12 @@
       "location": "Aarau Telli",
       "distance": "S",
       "terrain": "stadt",
-      "lat": 47.39852523803711,
-      "lon": 8.060079574584961,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13765"
+      "lat": 47.40814,
+      "lon": 8.06133,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13765",
+      "omap_name": "Aarau-Telli",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=389"
     },
     {
       "uid": "13766",
@@ -398,10 +466,12 @@
       "location": "Munihubel",
       "distance": "M",
       "terrain": "wald",
-      "lat": 47.290138244628906,
-      "lon": 7.976170539855957,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13766"
+      "lat": 47.291738,
+      "lon": 7.95421,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13766",
+      "omap_name": "Munihubel",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=62"
     },
     {
       "uid": "13750",
@@ -542,10 +612,12 @@
       "location": "Honeret",
       "distance": "M",
       "terrain": "wald",
-      "lat": 47.37753677368164,
-      "lon": 8.404751777648926,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13822"
+      "lat": 47.382388,
+      "lon": 8.405352,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13822",
+      "omap_name": "Honeret",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1396"
     },
     {
       "uid": "13791",
@@ -574,10 +646,12 @@
       "location": "Hasenberg (Jagdstart)",
       "distance": "L",
       "terrain": "wald",
-      "lat": 47.26441955566406,
-      "lon": 8.258247375488281,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13823"
+      "lat": 47.406097,
+      "lon": 8.366034,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13823",
+      "omap_name": "Hasenberg",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=402"
     },
     {
       "uid": "13841",
@@ -590,10 +664,12 @@
       "location": "Honegg",
       "distance": "M",
       "terrain": "wald",
-      "lat": 46.87207794189453,
-      "lon": 8.172464370727539,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13841"
+      "lat": 46.806653,
+      "lon": 7.779259,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13841",
+      "omap_name": "Honegg",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1090"
     },
     {
       "uid": "13878",
@@ -622,10 +698,12 @@
       "location": "Siggenberg",
       "distance": "L",
       "terrain": "wald",
-      "lat": 47.49872970581055,
-      "lon": 8.289863586425781,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13768"
+      "lat": 47.510211,
+      "lon": 8.280735,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13768",
+      "omap_name": "Siggenberg",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1020061"
     },
     {
       "uid": "13769",
@@ -654,10 +732,92 @@
       "location": "Corcelles",
       "distance": "",
       "terrain": "wald",
-      "lat": 47.29181671142578,
-      "lon": 7.472622394561768,
+      "lat": 47.28389,
+      "lon": 7.465063,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13840",
+      "omap_name": "Corcelles",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=1029"
+    },
+    {
+      "uid": "13897",
+      "date": "2028-09-24",
+      "weekday": "So",
+      "region": "NOS",
+      "code": "",
+      "name": "1. Etappe Heidiland Orienteering Tour",
+      "organizer": "OL-Team Heidiland",
+      "location": "tbd",
+      "distance": "",
+      "terrain": "wald",
+      "lat": 47.459877014160156,
+      "lon": 9.043169021606445,
       "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13840"
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13897"
+    },
+    {
+      "uid": "13898",
+      "date": "2028-09-25",
+      "weekday": "Mo",
+      "region": "NOS",
+      "code": "",
+      "name": "2. Etappe Heidiland Orienteering Tour",
+      "organizer": "OL-Team Heidiland",
+      "location": "tbd",
+      "distance": "",
+      "terrain": "wald",
+      "lat": 47.459877014160156,
+      "lon": 9.043169021606445,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13898"
+    },
+    {
+      "uid": "13899",
+      "date": "2028-09-26",
+      "weekday": "Di",
+      "region": "NOS",
+      "code": "",
+      "name": "3. Etappe Heidiland Orienteering Tour",
+      "organizer": "OL-Team Heidiland",
+      "location": "tbd",
+      "distance": "",
+      "terrain": "wald",
+      "lat": 47.459877014160156,
+      "lon": 9.043169021606445,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13899"
+    },
+    {
+      "uid": "13900",
+      "date": "2028-09-27",
+      "weekday": "Mi",
+      "region": "NOS",
+      "code": "",
+      "name": "4. Etappe Heidiland Orienteering Tour",
+      "organizer": "OL-Team Heidiland",
+      "location": "tbd",
+      "distance": "",
+      "terrain": "wald",
+      "lat": 47.459877014160156,
+      "lon": 9.043169021606445,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13900"
+    },
+    {
+      "uid": "13901",
+      "date": "2028-09-29",
+      "weekday": "Fr",
+      "region": "NOS",
+      "code": "",
+      "name": "5. Etappe Heidiland Orienteering Tour",
+      "organizer": "OL-Team Heidiland",
+      "location": "tbd",
+      "distance": "",
+      "terrain": "wald",
+      "lat": 47.459877014160156,
+      "lon": 9.043169021606445,
+      "coord_source": "approx",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13901"
     },
     {
       "uid": "13772",
@@ -666,12 +826,12 @@
       "region": "NOS",
       "code": "**A",
       "name": "Nationaler OL Mitteldistanz",
-      "organizer": "OK Weltcup Plus",
-      "location": "Region Sargans / Pizol",
-      "distance": "M",
-      "terrain": "wald",
-      "lat": 47.04579544067383,
-      "lon": 9.441722869873047,
+      "organizer": "OL Regio Wil / OLG Stäfa / OL- Region Bad Ragaz - Pizol",
+      "location": "M 🌲",
+      "distance": "",
+      "terrain": "unbekannt",
+      "lat": 47.45767593383789,
+      "lon": 8.964278221130371,
       "coord_source": "approx",
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13772"
     },
@@ -682,13 +842,13 @@
       "region": "NOS",
       "code": "**A",
       "name": "Nationaler OL Langdistanz",
-      "organizer": "OK Weltcup Plus",
-      "location": "Region Sargans / Pizol",
-      "distance": "L",
-      "terrain": "wald",
-      "lat": 47.04579544067383,
-      "lon": 9.441722869873047,
-      "coord_source": "approx",
+      "organizer": "OL Regio Wil / OLG Stäfa / OL- Region Bad Ragaz - Pizol",
+      "location": "L 🌲",
+      "distance": "",
+      "terrain": "unbekannt",
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
       "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13773"
     },
     {
@@ -734,10 +894,28 @@
       "location": "Scheidegg-Horben",
       "distance": "",
       "terrain": "wald",
-      "lat": 46.453731536865234,
-      "lon": 7.139216899871826,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13845"
+      "lat": 46.905561,
+      "lon": 7.793009,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13845",
+      "omap_name": "Scheidegg-Horben",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=557"
+    },
+    {
+      "uid": "13892",
+      "date": "2028-10-21",
+      "weekday": "Sa",
+      "region": "NOM",
+      "code": "",
+      "name": "Nacht OL Meisterschaft",
+      "organizer": "TBD",
+      "location": "TBD",
+      "distance": "L",
+      "terrain": "wald",
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13892"
     },
     {
       "uid": "13770",
@@ -750,10 +928,12 @@
       "location": "Tägerwilerwald",
       "distance": "L",
       "terrain": "wald",
-      "lat": 47.64474868774414,
-      "lon": 9.129133224487305,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13770"
+      "lat": 47.640733,
+      "lon": 9.102128,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13770",
+      "omap_name": "Tägerwilerwald",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=345"
     },
     {
       "uid": "13784",
@@ -766,10 +946,12 @@
       "location": "Gäuerban",
       "distance": "L",
       "terrain": "wald",
-      "lat": 47.21844482421875,
-      "lon": 7.71953821182251,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13784"
+      "lat": 47.283301,
+      "lon": 7.808729,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13784",
+      "omap_name": "Gäuerban",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=818"
     },
     {
       "uid": "13785",
@@ -782,10 +964,12 @@
       "location": "Längwald Ost",
       "distance": "",
       "terrain": "wald",
-      "lat": 46.95596694946289,
-      "lon": 7.495543003082275,
-      "coord_source": "approx",
-      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13785"
+      "lat": 47.256511,
+      "lon": 7.742487,
+      "coord_source": "omap",
+      "detail_url": "https://o-l.ch/cgi-bin/fixtures?mode=show&unique_id=13785",
+      "omap_name": "Längwald Ost",
+      "omap_url": "https://omap.ch/map_detail.php?lang=&idm=818_51"
     },
     {
       "uid": "13882",
